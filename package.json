@@ -8,13 +8,13 @@
     "lib/**/*"
   ],
   "scripts": {
-    "bdd": "npx jest -i --watch --no-cache",
-    "build": "npx rollup --config rollup.config.js --environment BUILD:production",
-    "check-format": "npx prettier --check src",
-    "dev": "npx rollup --config rollup.config.js -w",
-    "format": "npx prettier --write src",
-    "lib": "npx rollup --config rollup.config.js --environment BUILD:lib",
-    "test": "npx jest"
+    "bdd": "bun x jest -i --watch --no-cache",
+    "build": "bun x rollup --config rollup.config.js --environment BUILD:production",
+    "check-format": "bun x prettier --check src",
+    "dev": "bun x rollup --config rollup.config.js -w",
+    "format": "bun x prettier --write src",
+    "lib": "bun x rollup --config rollup.config.js --environment BUILD:lib",
+    "test": "bun x jest"
   },
   "keywords": [
     "obsidian",

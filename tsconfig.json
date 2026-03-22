@@ -19,7 +19,8 @@
     "importHelpers": true,
     "downlevelIteration": true,
     "esModuleInterop": true,
-    "lib": ["dom", "scripthost", "ES2022"]
+    "lib": ["dom", "dom.iterable", "scripthost", "ES2022"],
+    "types": ["node", "jest", "luxon", "papaparse", "parsimmon"]
   },
   "include": ["src/**/*.ts", "src/**/*.tsx"],
   "exclude": ["lib/**/*"]

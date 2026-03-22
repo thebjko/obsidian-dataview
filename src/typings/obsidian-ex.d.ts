@@ -36,5 +36,9 @@ declare module "obsidian" {
 declare global {
     interface Window {
         DataviewAPI?: DataviewApi;
+        CodeMirror: {
+            defineMode(name: string, factory: (config: any) => any): void;
+            getMode(config: any, mode: string): any;
+        };
     }
 }
